@@ -1,4 +1,6 @@
-## Hi there 👋
+Hello all! My name is Alexander and I am a freshman currently attending UCF as a comp sci major! I am currently 
+taking CS1 and am looking for any projects or things of that sort that may pertain to my current
+knowledge set!
 
 <!--
 **A1exOnGitHub/A1exOnGitHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
